@@ -1,0 +1,129 @@
+
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Elektro Gitar Dünyası</title>
+    
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-9ndCyUaIbzAi2FUVXJi0CjmCapSmO7SnpJef0486qhLnuZ2cdeRhO02iuK6FUUVM" crossorigin="anonymous">
+    
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top">
+        <div class="container">
+            <a class="navbar-brand" href="#">
+                <i class="fas fa-guitar"></i>Rock N' Roll Guitar
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+            </div>
+        </div>
+    </nav>
+
+    <header class="hero-section text-center text-white d-flex align-items-center justify-content-center mt-5">
+        <div class="container">
+            <h1 class="display-1 fw-bold">Ritim Seninle Başlar</h1>
+            <p class="lead mb-4">Efsanevi tonlara doğru ilk adımını at.</p>
+        </div>
+    </header>
+
+    <section id="gitarlar" class="py-5 bg-light">
+        <div class="container">
+            <h2 class="text-center mb-5 display-4">Öne Çıkan Gitarlar</h2>
+            
+            <div class="row row-cols-1 row-cols-md-3 g-4">
+                
+                <div class="col">
+                    <div class="card h-100 shadow-sm border-0">
+                        <div class="card-img-top guitar-img-placeholder">
+                            <img src="strat.jpeg" alt="">
+                        </div>
+                        <div class="card-body text-center">
+                            <h5 class="card-title">Klasik S-Tipi</h5>
+                            <p class="card-text">Pürüzsüz tonlar ve rahat çalınabilirlik. Rock, blues ve pop için ideal.</p>
+                            <a href="#" class="btn btn-outline-dark mt-2">İncele</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col">
+                    <div class="card h-100 shadow-sm border-0">
+                        <div class="card-img-top guitar-img-placeholder">
+                            <img src="telecaster.jpeg" alt="">
+                        </div>
+                        <div class="card-body text-center">
+                            <h5 class="card-title">Telecaster Tipi</h5>
+                            <p class="card-text">Temiz tonlar ve müzikal çeşitlilik sunar.</p>
+                            <a href="#" class="btn btn-outline-dark mt-2">İncele</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col">
+                    <div class="card h-100 shadow-sm border-0">
+                        <div class="card-img-top guitar-img-placeholder">
+                            <img src="hollow.jpeg" alt="">
+                        </div>
+                        <div class="card-body text-center">
+                            <h5 class="card-title">Vintage Hollow Body</h5>
+                            <p class="card-text">Sıcak, rezonanslı tonlar. Caz, blues ve indie rock için eşsiz bir seçim.</p>
+                            <a href="#" class="btn btn-outline-dark mt-2">İncele</a>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+    
+    <section id="hakkimizda" class="py-5 bg-dark text-white">
+        <div class="container text-center">
+            <h2 class="mb-3">Müziğe Olan Tutkumuz</h2>
+            <p class="lead mx-auto" style="max-width: 700px;">
+                Yıllardır elektro gitarın sihirli dünyasına hizmet ediyoruz. Amacımız, ister sahneye yeni çıkın ister bir stüdyo efsanesi olun, size en uygun enstrümanı sunmaktır. Kalite ve ton garantisi veriyoruz.
+            </p>
+        </div>
+    </section>
+
+    <section id="iletisim" class="py-5">
+        <div class="container">
+            <h2 class="text-center mb-5 display-5">Bize Ulaşın</h2>
+            <div class="row justify-content-center">
+                <div class="col-lg-8">
+                    <form>
+                        <div class="mb-3">
+                            <label for="adSoyad" class="form-label">Adınız Soyadınız</label>
+                            <input type="text" class="form-control" id="adSoyad" placeholder="Adınızı giriniz" required>
+                        </div>
+                        <div class="mb-3">
+                            <label for="email" class="form-label">E-posta Adresi</label>
+                            <input type="email" class="form-control" id="email" placeholder="ornek@mail.com" required>
+                        </div>
+                        <div class="mb-3">
+                            <label for="mesaj" class="form-label">Mesajınız</label>
+                            <textarea class="form-control" id="mesaj" rows="4" placeholder="Sorunuzu veya yorumunuzu yazın..." required></textarea>
+                        </div>
+                        <div class="d-grid">
+                            <button type="submit" class="btn btn-warning btn-lg">Gönder</button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="bg-dark text-white py-4">
+        <div class="container text-center">
+            <p class="mb-0">&copy; 2025 Rock N' Roll Guitar. Tüm Hakları Saklıdır.</p>
+        </div>
+    </footer>
+    </body>
+</html>
+
+
+
