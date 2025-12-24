@@ -19,7 +19,5 @@ Bootstrap 5 kullanılarak responsive (mobil uyumlu) bir yapı oluşturulmuş, ö
 - **HTML5**
 - **CSS3**
 - **Bootstrap 5.3**
-- (CDN üzerinden Bootstrap kullanılmıştır)
 
-## 📁 Proje Dosya Yapısı
 
